@@ -121,3 +121,4 @@ openx.com, 563905670, RESELLER, 6a698e2ec38604c6
 triplelift.com, 13883, RESELLER, 6c33edb13117fd86
 triplelift.com, 14709, RESELLER, 6c33edb13117fd86
 lijit.com, 528770, RESELLER, fafdf38b16bf6b2b
+google.com, pub-5508404251730528, DIRECT, f08c47fec0942fa0
